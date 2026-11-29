@@ -1,10 +1,16 @@
 {
  "season": 11,
- "today": "2026-11-28",
+ "today": "2026-11-29",
  "sets": 17,
- "schedule": 24,
- "deeplol_matched": 13,
+ "schedule": 144,
+ "deeplol_matched": 16,
  "issues": [
+  {
+   "kind": "누락",
+   "level": "경고",
+   "where": "R2 GNS vs SSG",
+   "msg": "2026-11-28 시리즈 기록이 하나도 없어요 (3세트 일정, 2승 먼저인 쪽이 승리)"
+  },
   {
    "kind": "입력",
    "level": "참고",
@@ -37,6 +43,7 @@
   }
  ],
  "summary": {
+  "누락": 1,
   "입력": 3,
   "이름": 2
  }
