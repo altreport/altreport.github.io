@@ -7,24 +7,50 @@
  "issues": [
   {
    "kind": "입력",
-   "level": "참고",
-   "where": "R1 SSG vs FB (80)",
-   "msg": "POG가 입력되지 않았어요"
-  },
-  {
-   "kind": "입력",
-   "level": "참고",
-   "where": "R1 SSG vs FB (120)",
-   "msg": "POG가 입력되지 않았어요"
-  },
-  {
-   "kind": "입력",
-   "level": "참고",
+   "level": "경고",
    "where": "R1 SSG vs FB (150)",
-   "msg": "POG가 입력되지 않았어요"
+   "msg": "같은 챔피언이 2번 있어요: 미스포츈"
+  },
+  {
+   "kind": "이름",
+   "level": "경고",
+   "where": "'JONGBA'",
+   "msg": "로스터에 없는 이름 — 1세트 (R3 SSG). 오타거나 로스터 미등록"
+  },
+  {
+   "kind": "이름",
+   "level": "경고",
+   "where": "'HAPPPPY'",
+   "msg": "로스터에 없는 이름 — 1세트 (R3 SSG). 오타거나 로스터 미등록"
+  },
+  {
+   "kind": "이름",
+   "level": "경고",
+   "where": "'JIOT'",
+   "msg": "로스터에 없는 이름 — 1세트 (R3 GST). 오타거나 로스터 미등록"
+  },
+  {
+   "kind": "이름",
+   "level": "경고",
+   "where": "'SONNIE'",
+   "msg": "로스터에 없는 이름 — 2세트 (R3 SSG). 오타거나 로스터 미등록"
+  },
+  {
+   "kind": "deeplol",
+   "level": "경고",
+   "where": "R1 SSG vs FB 3세트 (150)",
+   "msg": "포털 챔피언이 deeplol과 달라요: 포털 미스포츈 ↔ deeplol 자야 (포털 입력 오타 의심)"
+  },
+  {
+   "kind": "deeplol",
+   "level": "경고",
+   "where": "R1 SSG vs FB 3세트 (150)",
+   "msg": "포털 승패가 deeplol과 반대예요"
   }
  ],
  "summary": {
-  "입력": 3
+  "입력": 1,
+  "이름": 4,
+  "deeplol": 2
  }
 }
