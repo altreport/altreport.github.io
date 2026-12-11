@@ -1,9 +1,43 @@
 {
  "season": 11,
- "today": "2026-12-10",
- "sets": 35,
+ "today": "2026-12-11",
+ "sets": 38,
  "schedule": 144,
- "deeplol_matched": 16,
- "issues": [],
- "summary": {}
+ "deeplol_matched": 19,
+ "issues": [
+  {
+   "kind": "입력",
+   "level": "참고",
+   "where": "R4 GNS vs SSG (195)",
+   "msg": "POG가 입력되지 않았어요"
+  },
+  {
+   "kind": "입력",
+   "level": "참고",
+   "where": "R4 GNS vs SSG (120)",
+   "msg": "POG가 입력되지 않았어요"
+  },
+  {
+   "kind": "입력",
+   "level": "참고",
+   "where": "R4 GNS vs SSG (150)",
+   "msg": "POG가 입력되지 않았어요"
+  },
+  {
+   "kind": "이름",
+   "level": "경고",
+   "where": "'Gun'",
+   "msg": "로스터에 없는 이름 — 2세트 (R4 SSG). 오타거나 로스터 미등록"
+  },
+  {
+   "kind": "이름",
+   "level": "경고",
+   "where": "'Ina'",
+   "msg": "로스터에 없는 이름 — 1세트 (R4 SSG). 오타거나 로스터 미등록"
+  }
+ ],
+ "summary": {
+  "입력": 3,
+  "이름": 2
+ }
 }
