@@ -1,10 +1,16 @@
 {
  "season": 11,
- "today": "2026-12-11",
+ "today": "2026-12-12",
  "sets": 38,
  "schedule": 144,
  "deeplol_matched": 19,
  "issues": [
+  {
+   "kind": "누락",
+   "level": "경고",
+   "where": "R4 FB vs GST",
+   "msg": "2026-12-11 시리즈 기록이 하나도 없어요 (3세트 일정, 2승 먼저인 쪽이 승리)"
+  },
   {
    "kind": "입력",
    "level": "참고",
@@ -34,10 +40,30 @@
    "level": "경고",
    "where": "'Ina'",
    "msg": "로스터에 없는 이름 — 1세트 (R4 SSG). 오타거나 로스터 미등록"
+  },
+  {
+   "kind": "deeplol",
+   "level": "경고",
+   "where": "deeplol 'ALT S11 R4 1'",
+   "msg": "포털에 이 경기 기록이 없어요 (R4 1세트, deeplol에만 있음)"
+  },
+  {
+   "kind": "deeplol",
+   "level": "경고",
+   "where": "deeplol 'ALT S11 R4 2'",
+   "msg": "포털에 이 경기 기록이 없어요 (R4 2세트, deeplol에만 있음)"
+  },
+  {
+   "kind": "deeplol",
+   "level": "경고",
+   "where": "deeplol 'ALT S11 R4 3'",
+   "msg": "포털에 이 경기 기록이 없어요 (R4 3세트, deeplol에만 있음)"
   }
  ],
  "summary": {
+  "누락": 1,
   "입력": 3,
-  "이름": 2
+  "이름": 2,
+  "deeplol": 3
  }
 }
