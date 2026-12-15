@@ -1,6 +1,6 @@
 {
  "season": 11,
- "today": "2026-12-14",
+ "today": "2026-12-15",
  "sets": 47,
  "schedule": 144,
  "deeplol_matched": 28,
@@ -21,42 +21,6 @@
    "kind": "입력",
    "level": "참고",
    "where": "R4 GNS vs SSG (150)",
-   "msg": "POG가 입력되지 않았어요"
-  },
-  {
-   "kind": "입력",
-   "level": "참고",
-   "where": "R4 FB vs GST (195)",
-   "msg": "POG가 입력되지 않았어요"
-  },
-  {
-   "kind": "입력",
-   "level": "참고",
-   "where": "R4 FB vs GST (120)",
-   "msg": "POG가 입력되지 않았어요"
-  },
-  {
-   "kind": "입력",
-   "level": "참고",
-   "where": "R4 FB vs GST (150)",
-   "msg": "POG가 입력되지 않았어요"
-  },
-  {
-   "kind": "입력",
-   "level": "참고",
-   "where": "R4 GST vs GNS (80)",
-   "msg": "POG가 입력되지 않았어요"
-  },
-  {
-   "kind": "입력",
-   "level": "참고",
-   "where": "R4 GST vs GNS (120)",
-   "msg": "POG가 입력되지 않았어요"
-  },
-  {
-   "kind": "입력",
-   "level": "참고",
-   "where": "R4 GST vs GNS (150)",
    "msg": "POG가 입력되지 않았어요"
   },
   {
@@ -91,7 +55,7 @@
   }
  ],
  "summary": {
-  "입력": 12,
+  "입력": 6,
   "이름": 2
  }
 }
