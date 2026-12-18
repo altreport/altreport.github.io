@@ -1,9 +1,9 @@
 {
  "season": 11,
- "today": "2026-12-17",
- "sets": 47,
+ "today": "2026-12-18",
+ "sets": 50,
  "schedule": 144,
- "deeplol_matched": 28,
+ "deeplol_matched": 31,
  "issues": [
   {
    "kind": "입력",
@@ -24,24 +24,6 @@
    "msg": "POG가 입력되지 않았어요"
   },
   {
-   "kind": "입력",
-   "level": "참고",
-   "where": "R4 SSG vs FB (80)",
-   "msg": "POG가 입력되지 않았어요"
-  },
-  {
-   "kind": "입력",
-   "level": "참고",
-   "where": "R4 SSG vs FB (120)",
-   "msg": "POG가 입력되지 않았어요"
-  },
-  {
-   "kind": "입력",
-   "level": "참고",
-   "where": "R4 SSG vs FB (150)",
-   "msg": "POG가 입력되지 않았어요"
-  },
-  {
    "kind": "이름",
    "level": "경고",
    "where": "'Gun'",
@@ -55,7 +37,7 @@
   }
  ],
  "summary": {
-  "입력": 6,
+  "입력": 3,
   "이름": 2
  }
 }
