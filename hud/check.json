@@ -1,22 +1,10 @@
 {
  "season": 11,
- "today": "2026-12-20",
- "sets": 50,
+ "today": "2026-12-21",
+ "sets": 59,
  "schedule": 144,
- "deeplol_matched": 31,
+ "deeplol_matched": 40,
  "issues": [
-  {
-   "kind": "누락",
-   "level": "경고",
-   "where": "R5 GST vs SSG",
-   "msg": "2026-12-19 시리즈 기록이 하나도 없어요 (3세트 일정, 2승 먼저인 쪽이 승리)"
-  },
-  {
-   "kind": "누락",
-   "level": "경고",
-   "where": "R5 SSG vs GNS",
-   "msg": "2026-12-18 시리즈 기록이 하나도 없어요 (3세트 일정, 2승 먼저인 쪽이 승리)"
-  },
   {
    "kind": "입력",
    "level": "참고",
@@ -36,6 +24,60 @@
    "msg": "POG가 입력되지 않았어요"
   },
   {
+   "kind": "입력",
+   "level": "참고",
+   "where": "R5 GNS vs FB (120)",
+   "msg": "POG가 입력되지 않았어요"
+  },
+  {
+   "kind": "입력",
+   "level": "참고",
+   "where": "R5 GNS vs FB (195)",
+   "msg": "POG가 입력되지 않았어요"
+  },
+  {
+   "kind": "입력",
+   "level": "참고",
+   "where": "R5 GNS vs FB (150)",
+   "msg": "POG가 입력되지 않았어요"
+  },
+  {
+   "kind": "입력",
+   "level": "참고",
+   "where": "R5 SSG vs GNS (120)",
+   "msg": "POG가 입력되지 않았어요"
+  },
+  {
+   "kind": "입력",
+   "level": "참고",
+   "where": "R5 SSG vs GNS (80)",
+   "msg": "POG가 입력되지 않았어요"
+  },
+  {
+   "kind": "입력",
+   "level": "참고",
+   "where": "R5 SSG vs GNS (150)",
+   "msg": "POG가 입력되지 않았어요"
+  },
+  {
+   "kind": "입력",
+   "level": "참고",
+   "where": "R5 GST vs SSG (120)",
+   "msg": "POG가 입력되지 않았어요"
+  },
+  {
+   "kind": "입력",
+   "level": "참고",
+   "where": "R5 GST vs SSG (195)",
+   "msg": "POG가 입력되지 않았어요"
+  },
+  {
+   "kind": "입력",
+   "level": "참고",
+   "where": "R5 GST vs SSG (150)",
+   "msg": "POG가 입력되지 않았어요"
+  },
+  {
    "kind": "이름",
    "level": "경고",
    "where": "'Gun'",
@@ -45,49 +87,29 @@
    "kind": "이름",
    "level": "경고",
    "where": "'Ina'",
-   "msg": "로스터에 없는 이름 — 1세트 (R4 SSG). 오타거나 로스터 미등록"
+   "msg": "로스터에 없는 이름 — 2세트 (R4 SSG, R5 SSG). 오타거나 로스터 미등록"
   },
   {
-   "kind": "deeplol",
+   "kind": "이름",
    "level": "경고",
-   "where": "deeplol 'ALT S11 R5 1'",
-   "msg": "포털에 이 경기 기록이 없어요 (R5 1세트, deeplol에만 있음)"
+   "where": "'벅차요'",
+   "msg": "로스터에 없는 이름 — 1세트 (R5 SSG). 오타거나 로스터 미등록"
   },
   {
-   "kind": "deeplol",
+   "kind": "이름",
    "level": "경고",
-   "where": "deeplol 'ALT S11 R5 2'",
-   "msg": "포털에 이 경기 기록이 없어요 (R5 2세트, deeplol에만 있음)"
+   "where": "'넓적부리도요'",
+   "msg": "로스터에 없는 이름 — 1세트 (R5 SSG). 오타거나 로스터 미등록"
   },
   {
-   "kind": "deeplol",
+   "kind": "이름",
    "level": "경고",
-   "where": "deeplol 'ALT S11 R5 3'",
-   "msg": "포털에 이 경기 기록이 없어요 (R5 3세트, deeplol에만 있음)"
-  },
-  {
-   "kind": "deeplol",
-   "level": "경고",
-   "where": "deeplol 'ALT S11 R5 1'",
-   "msg": "포털에 이 경기 기록이 없어요 (R5 1세트, deeplol에만 있음)"
-  },
-  {
-   "kind": "deeplol",
-   "level": "경고",
-   "where": "deeplol 'ALT S11 R5 2'",
-   "msg": "포털에 이 경기 기록이 없어요 (R5 2세트, deeplol에만 있음)"
-  },
-  {
-   "kind": "deeplol",
-   "level": "경고",
-   "where": "deeplol 'ALT S11 R5 3'",
-   "msg": "포털에 이 경기 기록이 없어요 (R5 3세트, deeplol에만 있음)"
+   "where": "'침팬지직업훈련장'",
+   "msg": "로스터에 없는 이름 — 1세트 (R5 GST). 오타거나 로스터 미등록"
   }
  ],
  "summary": {
-  "누락": 2,
-  "입력": 3,
-  "이름": 2,
-  "deeplol": 6
+  "입력": 12,
+  "이름": 5
  }
 }
