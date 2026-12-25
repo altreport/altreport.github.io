@@ -1,9 +1,9 @@
 {
  "season": 11,
- "today": "2026-12-24",
- "sets": 59,
+ "today": "2026-12-25",
+ "sets": 62,
  "schedule": 144,
- "deeplol_matched": 40,
+ "deeplol_matched": 43,
  "issues": [
   {
    "kind": "입력",
@@ -78,6 +78,24 @@
    "msg": "POG가 입력되지 않았어요"
   },
   {
+   "kind": "입력",
+   "level": "참고",
+   "where": "R6 GST vs GNS (120)",
+   "msg": "POG가 입력되지 않았어요"
+  },
+  {
+   "kind": "입력",
+   "level": "참고",
+   "where": "R6 GST vs GNS (150)",
+   "msg": "POG가 입력되지 않았어요"
+  },
+  {
+   "kind": "입력",
+   "level": "참고",
+   "where": "R6 GST vs GNS (195)",
+   "msg": "POG가 입력되지 않았어요"
+  },
+  {
    "kind": "이름",
    "level": "경고",
    "where": "'벅차요'",
@@ -94,10 +112,22 @@
    "level": "경고",
    "where": "'침팬지직업훈련장'",
    "msg": "로스터에 없는 이름 — 1세트 (R5 GST). 오타거나 로스터 미등록"
+  },
+  {
+   "kind": "이름",
+   "level": "경고",
+   "where": "'람머출몰지역'",
+   "msg": "로스터에 없는 이름 — 1세트 (R6 GST). 오타거나 로스터 미등록"
+  },
+  {
+   "kind": "이름",
+   "level": "경고",
+   "where": "'욱하은'",
+   "msg": "로스터에 없는 이름 — 1세트 (R6 GNS). 오타거나 로스터 미등록"
   }
  ],
  "summary": {
-  "입력": 12,
-  "이름": 3
+  "입력": 15,
+  "이름": 5
  }
 }
