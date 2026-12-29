@@ -1,140 +1,20 @@
 {
  "season": 11,
- "today": "2026-12-28",
+ "today": "2026-12-29",
  "sets": 70,
  "schedule": 144,
  "deeplol_matched": 51,
  "issues": [
   {
-   "kind": "일정외",
-   "level": "경고",
-   "where": "R5 GNS vs GST (120)",
-   "msg": "포털 기록인데 일정에 없는 조합이에요 (라운드·팀·등급 입력 확인)"
-  },
-  {
-   "kind": "일정외",
-   "level": "경고",
-   "where": "R5 GNS vs GST (150)",
-   "msg": "포털 기록인데 일정에 없는 조합이에요 (라운드·팀·등급 입력 확인)"
-  },
-  {
-   "kind": "일정외",
-   "level": "경고",
-   "where": "R5 FB vs SSG (120)",
-   "msg": "포털 기록인데 일정에 없는 조합이에요 (라운드·팀·등급 입력 확인)"
-  },
-  {
-   "kind": "일정외",
-   "level": "경고",
-   "where": "R5 FB vs SSG (150)",
-   "msg": "포털 기록인데 일정에 없는 조합이에요 (라운드·팀·등급 입력 확인)"
-  },
-  {
-   "kind": "일정외",
-   "level": "경고",
-   "where": "R5 FB vs SSG (195)",
-   "msg": "포털 기록인데 일정에 없는 조합이에요 (라운드·팀·등급 입력 확인)"
-  },
-  {
-   "kind": "누락",
-   "level": "경고",
-   "where": "R6 FB vs SSG",
-   "msg": "2026-12-25 시리즈 기록이 하나도 없어요 (3세트 일정, 2승 먼저인 쪽이 승리)"
-  },
-  {
-   "kind": "누락",
-   "level": "경고",
-   "where": "R6 GST vs GNS",
-   "msg": "2026-12-24 시리즈 기록이 하나도 없어요 (3세트 일정, 2승 먼저인 쪽이 승리)"
-  },
-  {
-   "kind": "입력",
-   "level": "참고",
-   "where": "R4 GNS vs SSG (195)",
-   "msg": "POG가 입력되지 않았어요"
-  },
-  {
-   "kind": "입력",
-   "level": "참고",
-   "where": "R4 GNS vs SSG (120)",
-   "msg": "POG가 입력되지 않았어요"
-  },
-  {
-   "kind": "입력",
-   "level": "참고",
-   "where": "R4 GNS vs SSG (150)",
-   "msg": "POG가 입력되지 않았어요"
-  },
-  {
-   "kind": "입력",
-   "level": "참고",
-   "where": "R5 SSG vs GNS (120)",
-   "msg": "POG가 입력되지 않았어요"
-  },
-  {
-   "kind": "입력",
-   "level": "참고",
-   "where": "R5 SSG vs GNS (80)",
-   "msg": "POG가 입력되지 않았어요"
-  },
-  {
-   "kind": "입력",
-   "level": "참고",
-   "where": "R5 SSG vs GNS (150)",
-   "msg": "POG가 입력되지 않았어요"
-  },
-  {
-   "kind": "입력",
-   "level": "참고",
-   "where": "R6 SSG vs GST (120)",
-   "msg": "POG가 입력되지 않았어요"
-  },
-  {
-   "kind": "입력",
-   "level": "참고",
-   "where": "R6 SSG vs GST (150)",
-   "msg": "POG가 입력되지 않았어요"
-  },
-  {
-   "kind": "입력",
-   "level": "참고",
-   "where": "R6 SSG vs GST (80)",
-   "msg": "POG가 입력되지 않았어요"
-  },
-  {
    "kind": "이름",
    "level": "경고",
-   "where": "'벅차요'",
-   "msg": "로스터에 없는 이름 — 2세트 (R5 SSG, R6 SSG). 오타거나 로스터 미등록"
-  },
-  {
-   "kind": "이름",
-   "level": "경고",
-   "where": "'넓적부리도요'",
+   "where": "'BIRDMAN'",
    "msg": "로스터에 없는 이름 — 1세트 (R5 SSG). 오타거나 로스터 미등록"
   },
   {
    "kind": "이름",
    "level": "경고",
-   "where": "'Ironic Blue'",
-   "msg": "로스터에 없는 이름 — 1세트 (R6 GST). 오타거나 로스터 미등록"
-  },
-  {
-   "kind": "이름",
-   "level": "경고",
-   "where": "'고점을추구하는남자'",
-   "msg": "로스터에 없는 이름 — 1세트 (R6 SSG). 오타거나 로스터 미등록"
-  },
-  {
-   "kind": "이름",
-   "level": "경고",
-   "where": "'람머출몰지역'",
-   "msg": "로스터에 없는 이름 — 1세트 (R6 GST). 오타거나 로스터 미등록"
-  },
-  {
-   "kind": "이름",
-   "level": "경고",
-   "where": "'dawit'",
+   "where": "'GOODMAN'",
    "msg": "로스터에 없는 이름 — 1세트 (R6 SSG). 오타거나 로스터 미등록"
   },
   {
@@ -145,10 +25,7 @@
   }
  ],
  "summary": {
-  "일정외": 5,
-  "누락": 2,
-  "입력": 9,
-  "이름": 6,
+  "이름": 2,
   "deeplol": 1
  }
 }
