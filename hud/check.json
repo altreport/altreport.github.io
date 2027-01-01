@@ -1,10 +1,28 @@
 {
  "season": 11,
- "today": "2026-12-31",
- "sets": 70,
+ "today": "2027-01-01",
+ "sets": 73,
  "schedule": 144,
- "deeplol_matched": 51,
+ "deeplol_matched": 54,
  "issues": [
+  {
+   "kind": "입력",
+   "level": "참고",
+   "where": "R7 FB vs SSG (80)",
+   "msg": "POG가 입력되지 않았어요"
+  },
+  {
+   "kind": "입력",
+   "level": "참고",
+   "where": "R7 FB vs SSG (150)",
+   "msg": "POG가 입력되지 않았어요"
+  },
+  {
+   "kind": "입력",
+   "level": "참고",
+   "where": "R7 FB vs SSG (120)",
+   "msg": "POG가 입력되지 않았어요"
+  },
   {
    "kind": "deeplol",
    "level": "경고",
@@ -13,6 +31,7 @@
   }
  ],
  "summary": {
+  "입력": 3,
   "deeplol": 1
  }
 }
