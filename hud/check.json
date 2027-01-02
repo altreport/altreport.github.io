@@ -1,9 +1,9 @@
 {
  "season": 11,
- "today": "2027-01-01",
- "sets": 73,
+ "today": "2027-01-02",
+ "sets": 76,
  "schedule": 144,
- "deeplol_matched": 54,
+ "deeplol_matched": 57,
  "issues": [
   {
    "kind": "입력",
@@ -24,6 +24,24 @@
    "msg": "POG가 입력되지 않았어요"
   },
   {
+   "kind": "입력",
+   "level": "참고",
+   "where": "R7 GNS vs GST (80)",
+   "msg": "POG가 입력되지 않았어요"
+  },
+  {
+   "kind": "입력",
+   "level": "참고",
+   "where": "R7 GNS vs GST (150)",
+   "msg": "POG가 입력되지 않았어요"
+  },
+  {
+   "kind": "입력",
+   "level": "참고",
+   "where": "R7 GNS vs GST (120)",
+   "msg": "POG가 입력되지 않았어요"
+  },
+  {
    "kind": "deeplol",
    "level": "경고",
    "where": "deeplol 'ALT S11 R6 3'",
@@ -31,7 +49,7 @@
   }
  ],
  "summary": {
-  "입력": 3,
+  "입력": 6,
   "deeplol": 1
  }
 }
